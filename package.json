@@ -1,0 +1,23 @@
+{
+  "name": "vps-benchmark",
+  "version": "1.0.0",
+  "description": "Ferramenta completa de benchmark para VPS com logs detalhados",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "benchmark": "node src/index.js --all",
+    "cpu": "node src/index.js --cpu",
+    "memory": "node src/index.js --memory",
+    "disk": "node src/index.js --disk",
+    "network": "node src/index.js --network",
+    "report": "node src/report.js"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "cli-progress": "^3.12.0",
+    "systeminformation": "^5.22.11"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
